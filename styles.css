@@ -78,6 +78,35 @@ a:hover {
   line-height: 1.55;
 }
 
+.hero-role {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.2px;
+  line-height: 1.3;
+  margin-bottom: 14px;
+}
+
+.hero-cta {
+  margin-top: 26px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #9c512e;          /* a deeper shade of the accent, so white text reads clearly */
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border-bottom: none;
+}
+
+.hero-btn:hover {
+  background: #84441f;
+  border-bottom: none;
+}
+
 /* ── BIO ── */
 .bio {
   margin-bottom: 56px;
