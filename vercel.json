@@ -1,5 +1,30 @@
 {
   "rewrites": [
-    { "source": "/api/auth/:path*", "destination": "/api/auth?path=:path*" }
+    {
+      "source": "/api/auth/:path*",
+      "destination": "/api/auth?path=:path*"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/research/gridification/:path*",
+      "destination": "https://musicalform.org/research/gridification",
+      "permanent": true
+    },
+    {
+      "source": "/research/perfect-music-democracy.pdf",
+      "destination": "https://musicalform.org/research/perfect-music-democracy",
+      "permanent": true
+    },
+    {
+      "source": "/research/listening-to-ai-25-years.pdf",
+      "destination": "https://musicalform.org/research/listening-to-aimusic-25-years",
+      "permanent": true
+    },
+    {
+      "source": "/research/:path*",
+      "destination": "https://musicalform.org/research",
+      "permanent": true
+    }
   ]
 }
